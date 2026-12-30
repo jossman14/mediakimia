@@ -1,0 +1,13 @@
+{
+  "name": "mediakimia",
+  "private": true,
+  "description": "ChemCool: media pembelajaran kimia (situs statis, tanpa build)",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "test": "node --test --test-concurrency=1 tests/soal.test.js tests/tautan.test.js tests/situs.test.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}

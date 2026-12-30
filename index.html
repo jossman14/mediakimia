@@ -1,260 +1,106 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>ChemCool</title>
-    <link rel="icon" href="img/favicon.png" />
-    <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/animate.css" />
-    <link rel="stylesheet" href="css/owl.carousel.min.css" />
-    <link rel="stylesheet" href="css/themify-icons.css" />
-    <link rel="stylesheet" href="css/flaticon.css" />
-    <link rel="stylesheet" href="css/magnific-popup.css" />
-    <link rel="stylesheet" href="css/slick.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/elga.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src https://docs.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>ChemCool: belajar redoks dan tata nama senyawa</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:image" content="img/og.png">
+  <meta property="og:image:alt" content="ChemCool: irisan apel yang mencokelat bertahap karena oksidasi.">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <header class="main_menu home_menu">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-12">
-                    <nav class="navbar navbar-expand-lg navbar-light">
-                        <a class="navbar-brand el-logo" href="index.html">
-                            <img src="img/logo.png" alt="logo" />
-                        </a>
-                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-                        <div class="collapse navbar-collapse main-menu-item justify-content-end" id="navbarSupportedContent">
-                            <ul class="navbar-nav align-items-center">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="index.html">Beranda</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="tutorial.html">Tutorial Media</a>
-                                </li>
-                                <li class="nav-item dropdown">
-                                    <a class="nav-link dropdown-toggle" href="lks.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  LKPD
-                </a>
-                                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                        <a class="dropdown-item" href="lks.html">LKPD Redoks I</a>
-                                        <a class="dropdown-item" href="lksredoks2.html">LKPD Redoks II</a>
-                                        <a class="dropdown-item" href="lkspraktikum1.html">LKPD Praktikum I</a>
-                                        <a class="dropdown-item" href="lkspraktikum2.html">LKPD Praktikum II</a>
-                                        <a class="dropdown-item" href="lkstata1.html">LKPD Tata Nama Senyawa I</a>
-                                        <a class="dropdown-item" href="lks1.html">LKPD Tata Nama Senyawa II</a
-                  >
-                </div>
-              </li>
-              <li class="nav-item dropdown">
-                <a
-                  class="nav-link dropdown-toggle"
-                  href="bahanAjar.html"
-                  id="navbarDropdown"
-                  role="button"
-                  data-toggle="dropdown"
-                  aria-haspopup="true"
-                  aria-expanded="false"
-                >
-                  Bahan Ajar
-                </a>
-                                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                            <a class="dropdown-item" href="bahanAjar.html">Bahan Ajar Redoks</a
-                  >
-                  <a class="dropdown-item" href="bahanAjar1.html"
-                    >Bahan Ajar Tata Nama Senyawa</a
-                  >
-                </div>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="powerpoint.html">Power Point</a>
-                                </li>
-                                <li class="nav-item dropdown">
-                                    <a class="nav-link dropdown-toggle" href="pretest.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  Ujian
-                </a>
-                                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                        <a class="dropdown-item" href="pretest.html">Pre Test</a>
-                                        <a class="dropdown-item" href="posttest.html">Post Test</a
-                  >
-                </div>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="https://iupac.org">IUPAC</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="pengayaan.html">Pengayaan</a>
-                                </li>
-                            </ul>
-                            </div>
-                    </nav>
-                    </div>
-                    </div>
-                    </div>
-    </header>
-    <div class="container">
-        <div class="text-center" style="margin-top: 5rem;">
-            <img src="img/unnes.png" class="rounded" alt="Cinque Terre" width="150px">
-        </div>
+  <a class="lewati" href="#isi">Lewati ke isi</a>
+  <header class="kop">
+    <div class="wadah">
+      <a class="merek" href="index.html"><img src="img/favicon.png" alt="" width="32" height="32">ChemCool</a>
+      <nav aria-label="Utama">
+        <ul>
+          <li><a href="index.html" aria-current="page">Beranda</a></li>
+          <li><a href="index.html#materi">Materi</a></li>
+          <li><a href="index.html#lkpd">LKPD</a></li>
+          <li><a href="index.html#ujian">Ujian</a></li>
+          <li><a href="ralat.html">Ralat</a></li>
+          <li><a href="tutorial.html">Panduan</a></li>
+        </ul>
+      </nav>
     </div>
-    <div style="margin-top: 3rem;" class="container">
-        <div class="text-center m-3">
-            <h3>Pengembang Media Pembelajaran</h3>
+  </header>
+  <main id="isi" class="wadah">
+    <div class="sampul">
+      <div>
+        <h1>Kenapa apel yang sudah digigit berubah cokelat?</h1>
+        <p class="pengantar">Selamat datang di media pembelajaran kimia. Kita akan belajar reaksi redoks dan tata nama senyawa menurut aturan IUPAC.</p>
+        <div class="aksi">
+          <a class="tombol" href="pretest.html">Ayo mulai sekarang</a>
+          <a class="tombol garis" href="lks.html">Mulai belajar</a>
         </div>
-        <div class="row mx-auto">
-            <div class="col-sm-12 col-md-6 col-lg-3 ">
-                <div class="text-center">
-                    <img src="img/sudarmin.png" class="rounded" alt="Cinque Terre" width="150px" height="150px">
-                    <div>
-                        <h5 class="mt-3">Prof. Dr Sudarmin M.Si</h5>
-                        <p class="mb-3">Penguji 1</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-12 col-md-6 col-lg-3 ">
-                <div class="text-center">
-                    <img src="img/nurhayati.jpg" class="rounded" alt="Cinque Terre" width="150px" height="150px">
-                    <div>
-                        <h5 class="mt-3">Dra. Sri Nurhayati M.Pd</h5>
-                        <p class="mb-3">Penguji 2</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-12 col-md-6 col-lg-3 ">
-                <div class="text-center">
-                    <img src="img/woro.png" class="rounded" alt="Cinque Terre" width="150px" height="150px">
-                    <div>
-                        <h5 class="mt-3">Dr. Woro Sumarni M.Si</h5>
-                        <p class="mb-3">Penguji 3</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-sm-12 col-md-6 col-lg-3 ">
-                <div class="text-center">
-                    <img src="img/elga.png" class="rounded" alt="Cinque Terre" width="150px" height="150px">
-                    <div>
-                        <h5 class="mt-3">Brigitta Elga Kusuma Dewi</h5>
-                        <p class="mb-3">Pengembang Media</p>
-                    </div>
-                </div>
-            </div>
-
-        </div>
+      </div>
+      <figure>
+        <img src="img/apel-oksidasi.webp" width="1200" height="500" alt="Empat irisan apel berurutan. Yang baru dipotong dagingnya putih kekuningan; makin lama terkena udara, bagian cokelatnya makin luas dan makin gelap.">
+        <figcaption>Coba tanyakan kepada gurumu, lalu cari tahu jawabannya di materi di bawah.</figcaption>
+      </figure>
     </div>
-    <section class="banner_part">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6 col-xl-6">
-                    <div class="banner_text">
-                        <div class="banner_text_iner">
-                            <h1 style="font-size: 2.5rem;">Selamat Datang di Media Pembelajaran Kimia</h1>
-                            <p>
-                                Hallo semua, selamat datang di media pembelajaran. Hari ini kita akan belajar reaksi redoks dan tata nama senyawa kimia menurut aturan IUPAC
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6 col-xl-6 banner_text_iner">
-                    <img class="mb-3 gambar_banner" src="img/banner_img.png" alt="" />
-                    <p class="">
-                        Wah kenapa nih dengan apelnya? coba tanyakan kepada gurumu, kenapa apel tersebut bisa menjadi seperti itu? Bagaimana jawaban gurumu? kalau belum paham yuk kita cari tahu lebih dalam tentang peristiwa diatas. tapi sebelum itu kita tes dulu yuk pemahaman
-                        awal kita dengan tes berikut
-                    </p>
-                    <div class="row justify-content-center">
-                        <a href="pretest.html" class="btn_1 btn_mulai_skrng mt-4">Ayo Mulai Sekarang</a>
-                    </div>
 
-                </div>
-            </div>
-        </div>
-    </section>
+    <h2 id="alur">Urutan belajar</h2>
+    <ol class="alur">
+      <li><a href="pretest.html">Pre Test</a><span>Cek pemahaman awalmu.</span></li>
+      <li><a href="#lkpd">LKPD</a><span>Kerjakan lembar kerja bersama kelompok.</span></li>
+      <li><a href="#materi">Bahan ajar</a><span>Kalau ada yang kurang jelas, angkat tangan dan tanyakan kepada guru.</span></li>
+      <li><a href="quiz.html">Latihan kuis</a><span>Uji diri, baca pembahasan tiap soal.</span></li>
+      <li><a href="posttest.html">Post Test</a><span>Lihat apa yang sudah kamu kuasai.</span></li>
+    </ol>
 
-    <section class="guru_gan">
-        <div class="container">
-            <div class="row align-items-sm-center align-items-lg-stretch">
-                <div class="col-md-6 col-lg-6">
-                    <div class="">
-                        <img class="guru_gambar_gan" src="img/guru.png" alt="" />
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-6 pont">
-                    <div class="learning_member_text">
-                        <h2>Bagaimana tes yang sudah kalian kerjakan?</h2>
-                        <p>
-                            Apabila ada yang kurang jelas, coba tanyakan kepada guru anda dengan mengangkat tangan. jika tidak ada pertanyaan, Yuk Mulai Belajarnya.
-                        </p>
-                        <a href="lks.html" class="btn_1">Mulai Belajar</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <h2 id="materi">Materi</h2>
+    <ul class="daftar">
+      <li><a href="bahanAjar.html">Bahan Ajar Redoks</a> <span>flipbook 6 halaman</span></li>
+      <li><a href="bahanAjar1.html">Bahan Ajar Tata Nama Senyawa</a> <span>flipbook 6 halaman</span></li>
+      <li><a href="powerpoint.html">Power Point</a> <span>salindia redoks dan tata nama, ada soal interaktif</span></li>
+      <li><a href="video.html">Video pembelajaran</a> <span>perkaratan dan penyetaraan reaksi redoks</span></li>
+      <li><a href="pengayaan.html">Pengayaan</a> <span>bacaan tambahan di luar situs</span></li>
+      <li><a href="ralat.html">Ralat materi</a> <span>koreksi untuk salah tulis di materi</span></li>
+    </ul>
 
-        <footer class="footer-area">
-            <div class="container">
-                <div class="row justify-content-between">
-                    <div class="col-sm-6 col-md-4 col-xl-3">
-                        <div class="single-footer-widget footer_1">
-                            <a href="index.html">
-                                <img class="el-logo" src="img/logo.png" alt="" />
-                            </a>
-                            <p>
-                                Media ini menuntut anda bersikap responsif. jadi aktiflah bertanya tentang materi yang belum anda pahami.
-                            </p>
-                        </div>
-                    </div>
+    <h2 id="lkpd">LKPD (Lembar Kerja Peserta Didik)</h2>
+    <ul class="daftar">
+      <li><a href="lks.html">LKPD Redoks I</a> <span>lembar kerja reaksi reduksi dan oksidasi</span></li>
+      <li><a href="lksredoks2.html">LKPD Redoks II</a> <span>versi dengan video</span></li>
+      <li><a href="lkspraktikum1.html">LKPD Praktikum I</a> <span>sementara tidak tersedia</span></li>
+      <li><a href="lkspraktikum2.html">LKPD Praktikum II</a> <span>percobaan reaksi redoks, dengan video</span></li>
+      <li><a href="lkstata1.html">LKPD Tata Nama Senyawa I</a> <span>lembar kerja tata nama IUPAC</span></li>
+      <li><a href="lks1.html">LKPD Tata Nama Senyawa II</a> <span>versi dengan video</span></li>
+    </ul>
 
-                    <div class="col-xl-3 col-sm-6 col-md-4">
-                        <div class="single-footer-widget footer_2">
-                            <h4>Contact us</h4>
-                            <div class="contact_info">
-                                <p><span> Alamat :</span> Unnes</p>
-                                <p><span> Phone :</span> 08123456789</p>
-                                <p><span> Email : </span>brigittaelga98@gmail.com</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="container-fluid">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="copyright_part_text text-center">
-                            <div class="row">
-                                <div class="col-lg-12">
-                                    <p class="footer-text m-0">
-                                        Copyright &copy;
-                                        <script>
-                                            document.write(new Date().getFullYear());
-                                        </script>
-                                        All rights reserved | This template is made with
-                                        <i class="ti-heart" aria-hidden="true"></i> by
-                                        <a href="https://colorlib.com" target="_blank">Colorlib</a> and Crafted by
-                                        <a href="https://unnes.ac.id" target="_blank">Brigitta Elga Kusuma Dewi</a>
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </footer>
-        <script src="js/jquery-1.12.1.min.js"></script>
-        <script src="js/popper.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script src="js/jquery.magnific-popup.js"></script>
-        <script src="js/swiper.min.js"></script>
-        <script src="js/masonry.pkgd.js"></script>
-        <script src="js/owl.carousel.min.js"></script>
-        <script src="js/jquery.nice-select.min.js"></script>
-        <script src="js/slick.min.js"></script>
-        <script src="js/jquery.counterup.min.js"></script>
-        <script src="js/waypoints.min.js"></script>
-        <script src="js/custom.js"></script>
+    <h2 id="ujian">Ujian dan latihan</h2>
+    <ul class="daftar">
+      <li><a href="pretest.html">Pre Test</a> <span>dikerjakan sebelum belajar</span></li>
+      <li><a href="quiz.html">Latihan kuis</a> <span>10 soal acak, langsung dinilai</span></li>
+      <li><a href="posttest.html">Post Test</a> <span>dikerjakan sesudah belajar</span></li>
+    </ul>
+
+    <h2>Untuk guru</h2>
+    <ul class="daftar">
+      <li><a href="rpp.html">RPP</a> <span>belum dipublikasikan</span></li>
+      <li><a href="silabus.html">Silabus</a> <span>belum dipublikasikan</span></li>
+    </ul>
+
+    <h2>Pengembang media pembelajaran</h2>
+    <ul class="tim">
+      <li><img src="img/kecil/sudarmin.webp" width="210" height="280" alt="" loading="lazy"><strong>Prof. Dr. Sudarmin, M.Si.</strong><span>Penguji 1</span></li>
+      <li><img src="img/nurhayati.jpg" width="210" height="280" alt="" loading="lazy"><strong>Dra. Sri Nurhayati, M.Pd.</strong><span>Penguji 2</span></li>
+      <li><img src="img/kecil/woro.webp" width="162" height="215" alt="" loading="lazy"><strong>Dr. Woro Sumarni, M.Si.</strong><span>Penguji 3</span></li>
+      <li><img src="img/kecil/elga.webp" width="240" height="240" alt="" loading="lazy"><strong>Brigitta Elga Kusuma Dewi</strong><span>Pengembang media</span></li>
+    </ul>
+    <p><img src="img/kecil/unnes.webp" width="90" height="120" alt="Lambang Universitas Negeri Semarang" loading="lazy"></p>
+  </main>
+  <footer class="kaki">
+    <div class="wadah">
+      <p>ChemCool, media pembelajaran kimia oleh Brigitta Elga Kusuma Dewi, <a href="https://unnes.ac.id">Universitas Negeri Semarang</a>.</p>
+      <p>Kontak: <a href="mailto:brigittaelga98@gmail.com">brigittaelga98@gmail.com</a>. Rujukan tata nama: <a href="https://iupac.org">IUPAC</a>.</p>
+      <p>Desain awal situs memakai templat dari <a href="https://colorlib.com">Colorlib</a>.</p>
+    </div>
+  </footer>
 </body>
-
 </html>

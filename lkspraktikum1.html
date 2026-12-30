@@ -1,222 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>ChemCool | Lembar Kerja Siswa</title>
-    <link rel="icon" href="img/favicon.png" />
-    <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/animate.css" />
-    <link rel="stylesheet" href="css/owl.carousel.min.css" />
-    <link rel="stylesheet" href="css/themify-icons.css" />
-    <link rel="stylesheet" href="css/flaticon.css" />
-    <link rel="stylesheet" href="css/magnific-popup.css" />
-    <link rel="stylesheet" href="css/slick.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/elga.css" />
-    <script>
-        function includeHTML() {
-            var z, i, elmnt, file, xhttp;
-            z = document.getElementsByTagName("*");
-            for (i = 0; i < z.length; i++) {
-                elmnt = z[i];
-                file = elmnt.getAttribute("w3-include-html");
-                if (file) {
-                    xhttp = new XMLHttpRequest();
-                    xhttp.onreadystatechange = function() {
-                        if (this.readyState == 4) {
-                            if (this.status == 200) {
-                                elmnt.innerHTML = this.responseText;
-                            }
-                            if (this.status == 404) {
-                                elmnt.innerHTML = "Page not found.";
-                            }
-                            elmnt.removeAttribute("w3-include-html");
-                            includeHTML();
-                        }
-                    };
-                    xhttp.open("GET", file, true);
-                    xhttp.send();
-                    return;
-                }
-            }
-        }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src https://docs.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>LKPD Praktikum I | ChemCool</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:image" content="img/og.png">
+  <meta property="og:image:alt" content="ChemCool: irisan apel yang mencokelat bertahap karena oksidasi.">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <header class="main_menu single_page_menu">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-12">
-                    <nav class="navbar navbar-expand-lg navbar-light">
-                        <a class="navbar-brand el-logo" href="index.html">
-                            <img src="img/logo.png" alt="logo" />
-                        </a>
-                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-                        <div class="collapse navbar-collapse main-menu-item justify-content-end" id="navbarSupportedContent">
-                            <ul class="navbar-nav align-items-center">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="index.html">Beranda</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="tutorial.html">Tutorial Media</a>
-                                </li>
-                                <li class="nav-item dropdown">
-                                    <a class="nav-link dropdown-toggle" href="lks.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  LKPD
-                </a>
-                                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                        <a class="dropdown-item" href="lks.html">LKPD Redoks I</a>
-                                        <a class="dropdown-item" href="lksredoks2.html">LKPD Redoks II</a>
-                                        <a class="dropdown-item" href="lkspraktikum1.html">LKPD Praktikum I</a>
-                                        <a class="dropdown-item" href="lkspraktikum2.html">LKPD Praktikum II</a>
-                                        <a class="dropdown-item" href="lkstata1.html">LKPD Tata Nama Senyawa I</a>
-                                        <a class="dropdown-item" href="lks1.html">LKPD Tata Nama Senyawa II</a
-                  >
-                </div>
-              </li>
-              <li class="nav-item dropdown">
-                <a
-                  class="nav-link dropdown-toggle"
-                  href="bahanAjar.html"
-                  id="navbarDropdown"
-                  role="button"
-                  data-toggle="dropdown"
-                  aria-haspopup="true"
-                  aria-expanded="false"
-                >
-                  Bahan Ajar
-                </a>
-                                        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                            <a class="dropdown-item" href="bahanAjar.html">Bahan Ajar Redoks</a
-                  >
-                  <a class="dropdown-item" href="bahanAjar1.html"
-                    >Bahan Ajar Tata Nama Senyawa</a
-                  >
-                </div>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="powerpoint.html">Power Point</a>
-                                </li>
-                                <li class="nav-item dropdown">
-                                    <a class="nav-link dropdown-toggle" href="pretest.html" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  Ujian
-                </a>
-                                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
-                                        <a class="dropdown-item" href="pretest.html">Pre Test</a>
-                                        <a class="dropdown-item" href="posttest.html">Post Test</a
-                  >
-                </div>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="https://iupac.org">IUPAC</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="pengayaan.html">Pengayaan</a>
-                                </li>
-                            </ul>
-                            </div>
-                    </nav>
-                    </div>
-                    </div>
-                    </div>
-    </header>
-    <section class="breadcrumb breadcrumb_bg">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="breadcrumb_iner text-center">
-                        <div class="breadcrumb_iner_item">
-                            <h2>Lembar Kerja Siswa</h2>
-                            <p>
-                                <a class="el-link" href="index.html">Beranda</a><span>/</span
-                  ><a class="el-link" href="lks.html">Lembar Kerja Siswa</a>
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- materi mulai -->
-    <div class="flex-center-quiz flex-column-quiz m-3">
-      <h2>LKPD Praktikum</h2>
-      <p class="mb-2">
-        Halaman berikut berisi materi dan isian latihan pemhaman materi yang berguna untuk menambah pemahaman siswa
-      </p>
-      <a href="https://pdf.ac/41aaHp" target="_blank" class="btn_1">Belajar yuk</a>
+  <a class="lewati" href="#isi">Lewati ke isi</a>
+  <header class="kop">
+    <div class="wadah">
+      <a class="merek" href="index.html"><img src="img/favicon.png" alt="" width="32" height="32">ChemCool</a>
+      <nav aria-label="Utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#materi">Materi</a></li>
+          <li><a href="index.html#lkpd" aria-current="true">LKPD</a></li>
+          <li><a href="index.html#ujian">Ujian</a></li>
+          <li><a href="ralat.html">Ralat</a></li>
+          <li><a href="tutorial.html">Panduan</a></li>
+        </ul>
+      </nav>
     </div>
-    <!-- materi akhir -->
-    </div>
-    <footer class="footer-area">
-      <div class="container">
-        <div class="row justify-content-between">
-          <div class="col-sm-6 col-md-4 col-xl-3">
-            <div class="single-footer-widget footer_1">
-              <a href="index.html">
-                <img class="el-logo" src="img/logo.png" alt="" />
-              </a>
-              <p>
-                Media ini menuntut anda bersikap responsif. jadi aktiflah
-                bertanya tentang materi yang belum anda pahami.
-              </p>
-            </div>
-          </div>
+  </header>
+  <main id="isi" class="wadah">
+    <p class="jejak"><a href="index.html">Beranda</a> / <a href="index.html#lkpd">LKPD</a> / LKPD Praktikum I</p>
+    <h1>LKPD Praktikum I</h1>
+    <p class="pengantar">Berisi materi dan isian latihan untuk menambah pemahamanmu.</p>
 
-          <div class="col-xl-3 col-sm-6 col-md-4">
-            <div class="single-footer-widget footer_2">
-              <h4>Contact us</h4>
-              <div class="contact_info">
-                <p><span> Alamat :</span> Unnes</p>
-                            <p><span> Phone :</span> 08123456789</p>
-                            <p><span> Email : </span>brigittaelga98@gmail.com</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="container-fluid">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="copyright_part_text text-center">
-                        <div class="row">
-                            <div class="col-lg-12">
-                                <p class="footer-text m-0">
-                                    Copyright &copy;
-                                    <script>
-                                        document.write(new Date().getFullYear());
-                                    </script>
-                                    All rights reserved | This template is made with
-                                    <i class="ti-heart" aria-hidden="true"></i> by
-                                    <a href="https://colorlib.com" target="_blank">Colorlib</a> and Crafted by
-                                    <a href="https://unnes.ac.id" target="_blank">Brigitta Elga Kusuma Dewi</a
-                    >
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
-    <script src="js/jquery-1.12.1.min.js"></script>
-    <script>
-      includeHTML();
-    </script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/jquery.magnific-popup.js"></script>
-    <script src="js/swiper.min.js"></script>
-    <script src="js/masonry.pkgd.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.nice-select.min.js"></script>
-    <script src="js/slick.min.js"></script>
-    <script src="js/jquery.counterup.min.js"></script>
-    <script src="js/waypoints.min.js"></script>
-    <script src="js/custom.js"></script>
-  </body>
+    <div class="catatan">
+      <p><strong>Lembar ini sementara tidak tersedia.</strong> Tautan lamanya di layanan pdfFiller sudah kedaluwarsa. Minta salinannya kepada gurumu.</p>
+    </div>
+    <h2>Lembar lain</h2>
+    <ul class="daftar">
+      <li><a href="lks.html">LKPD Redoks I</a> <span>lembar kerja reaksi reduksi dan oksidasi</span></li>
+      <li><a href="lksredoks2.html">LKPD Redoks II</a> <span>versi dengan video</span></li>
+      <li><a href="lkspraktikum2.html">LKPD Praktikum II</a> <span>percobaan reaksi redoks, dengan video</span></li>
+      <li><a href="lkstata1.html">LKPD Tata Nama Senyawa I</a> <span>lembar kerja tata nama IUPAC</span></li>
+      <li><a href="lks1.html">LKPD Tata Nama Senyawa II</a> <span>versi dengan video</span></li>
+    </ul>
+  </main>
+  <footer class="kaki">
+    <div class="wadah">
+      <p>ChemCool, media pembelajaran kimia oleh Brigitta Elga Kusuma Dewi, <a href="https://unnes.ac.id">Universitas Negeri Semarang</a>.</p>
+      <p>Kontak: <a href="mailto:brigittaelga98@gmail.com">brigittaelga98@gmail.com</a>. Rujukan tata nama: <a href="https://iupac.org">IUPAC</a>.</p>
+      <p>Desain awal situs memakai templat dari <a href="https://colorlib.com">Colorlib</a>.</p>
+    </div>
+  </footer>
+</body>
 </html>

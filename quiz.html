@@ -1,23 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Quick Quiz</title>
-    <link rel="stylesheet" href="app.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src https://docs.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Latihan kuis | ChemCool</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <meta property="og:image" content="img/og.png">
+  <meta property="og:image:alt" content="ChemCool: irisan apel yang mencokelat bertahap karena oksidasi.">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-    <div class="container">
-        <div id="home" class="flex-center flex-column">
-            <h1>Quick Quiz</h1>
-            <a class="btn" href="/game.html">Play</a>
-            <a class="btn" href="/highscores.html">High Scores</a>
-            <a class="btn" href="/">Halaman Utama</a>
-        </div>
+  <a class="lewati" href="#isi">Lewati ke isi</a>
+  <header class="kop">
+    <div class="wadah">
+      <a class="merek" href="index.html"><img src="img/favicon.png" alt="" width="32" height="32">ChemCool</a>
+      <nav aria-label="Utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#materi">Materi</a></li>
+          <li><a href="index.html#lkpd">LKPD</a></li>
+          <li><a href="index.html#ujian" aria-current="true">Ujian</a></li>
+          <li><a href="ralat.html">Ralat</a></li>
+          <li><a href="tutorial.html">Panduan</a></li>
+        </ul>
+      </nav>
     </div>
+  </header>
+  <main id="isi" class="wadah kuis">
+    <p class="jejak"><a href="index.html">Beranda</a> / <a href="index.html#ujian">Ujian</a> / Latihan kuis</p>
+    <h1>Latihan kuis</h1>
+    <p class="pengantar">10 soal acak tentang redoks dan tata nama senyawa. Setiap jawaban benar bernilai 10, dan setiap soal ada pembahasannya.</p>
+    <div class="aksi">
+      <a class="tombol" href="game.html">Mulai kuis</a>
+      <a class="tombol garis" href="highscores.html">Skor tertinggi</a>
+    </div>
+  </main>
+  <footer class="kaki">
+    <div class="wadah">
+      <p>ChemCool, media pembelajaran kimia oleh Brigitta Elga Kusuma Dewi, <a href="https://unnes.ac.id">Universitas Negeri Semarang</a>.</p>
+      <p>Kontak: <a href="mailto:brigittaelga98@gmail.com">brigittaelga98@gmail.com</a>. Rujukan tata nama: <a href="https://iupac.org">IUPAC</a>.</p>
+      <p>Desain awal situs memakai templat dari <a href="https://colorlib.com">Colorlib</a>.</p>
+    </div>
+  </footer>
 </body>
-
 </html>
