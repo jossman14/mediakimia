@@ -125,7 +125,7 @@ main { padding-bottom: 3rem; }
 
 .sampul { display: grid; gap: 1.5rem; align-items: center; margin-top: 1rem; }
 .sampul figure { margin: 0; }
-.sampul figure img { display: block; width: 100%; background: #fff; padding: 0.5rem; }
+.sampul figure img { display: block; width: 100%; }
 .sampul figcaption { font-size: 0.95rem; color: var(--redup); }
 @media (min-width: 48rem) { .sampul { grid-template-columns: 1.1fr 0.9fr; } }
 
