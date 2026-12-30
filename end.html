@@ -1,29 +1,56 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="id">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Congrats!</title>
-    <link rel="stylesheet" href="app.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; frame-src https://docs.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Hasil kuis | ChemCool</title>
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="end.js" defer></script>
 </head>
-
 <body>
-    <div class="container">
-        <div id="end" class="flex-center flex-column">
-            <h1 id="finalScore"></h1>
-            <form>
-                <input type="text" name="username" id="username" placeholder="username" />
-                <button type="submit" class="btn" id="saveScoreBtn" onclick="saveHighScore(event)" disabled>
-            Save
-          </button>
-            </form>
-            <a class="btn" href="/game.html">Play Again</a>
-            <a class="btn" href="/">Go Home</a>
-        </div>
+  <a class="lewati" href="#isi">Lewati ke isi</a>
+  <header class="kop">
+    <div class="wadah">
+      <a class="merek" href="index.html"><img src="img/favicon.png" alt="" width="47" height="46">ChemCool</a>
+      <nav aria-label="Utama">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="index.html#materi">Materi</a></li>
+          <li><a href="index.html#lkpd">LKPD</a></li>
+          <li><a href="index.html#ujian" aria-current="true">Ujian</a></li>
+          <li><a href="ralat.html">Ralat</a></li>
+          <li><a href="tutorial.html">Panduan</a></li>
+        </ul>
+      </nav>
     </div>
-    <script src="end.js"></script>
+  </header>
+  <main id="isi" class="wadah kuis">
+    <h1>Hasil kuis</h1>
+    <noscript><p class="catatan">Kuis memerlukan JavaScript.</p></noscript>
+    <p id="kosong" hidden>Belum ada skor. Selesaikan kuis dulu.</p>
+    <div id="hasil" hidden>
+      <p class="skor-besar" id="finalScore"></p>
+      <form id="simpan" class="isian" autocomplete="off">
+        <label for="username">Nama untuk papan skor</label>
+        <input type="text" id="username" name="username" maxlength="20">
+        <button type="submit" class="tombol" id="saveScoreBtn" disabled>Simpan skor</button>
+      </form>
+      <p id="pesan" role="status"></p>
+    </div>
+    <div class="aksi">
+      <a class="tombol garis" href="game.html">Main lagi</a>
+      <a class="tombol garis" href="highscores.html">Skor tertinggi</a>
+      <a class="tombol garis" href="index.html">Beranda</a>
+    </div>
+  </main>
+  <footer class="kaki">
+    <div class="wadah">
+      <p>ChemCool, media pembelajaran kimia oleh Brigitta Elga Kusuma Dewi, <a href="https://unnes.ac.id">Universitas Negeri Semarang</a>.</p>
+      <p>Kontak: <a href="mailto:brigittaelga98@gmail.com">brigittaelga98@gmail.com</a>. Rujukan tata nama: <a href="https://iupac.org">IUPAC</a>.</p>
+      <p>Desain awal situs memakai templat dari <a href="https://colorlib.com">Colorlib</a>.</p>
+    </div>
+  </footer>
 </body>
-
 </html>

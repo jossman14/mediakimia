@@ -1,91 +1,526 @@
-[{
-        "question": "Inside which HTML element do we put the JavaScript??",
-        "choice1": "<script>",
-        "choice2": "<javascript>",
-        "choice3": "<js>",
-        "choice4": "<scripting>",
-        "choice5": "<scripting>",
-        "answer": 1
-    },
-    {
-        "question": "What is the correct syntax for referring to an external script called 'xxx.js'?",
-        "choice1": "<script href='xxx.js'>",
-        "choice2": "<script name='xxx.js'>",
-        "choice3": "<script src='xxx.js'>",
-        "choice4": "<script file='xxx.js'>",
-        "choice5": "<scripting>",
-        "answer": 3
-    },
-    {
-        "question": " How do you write 'Hello World' in an alert box?",
-        "choice1": "msgBox('Hello World');",
-        "choice2": "alertBox('Hello World');",
-        "choice3": "msg('Hello World');",
-        "choice4": "alert('Hello World');",
-        "choice5": "<scripting>",
-        "answer": 4
-    },
-    {
-        "question": "Inside which HTML element do we put the JavaScript??",
-        "choice1": "<script>",
-        "choice2": "<javascript>",
-        "choice3": "<js>",
-        "choice4": "<scripting>",
-        "choice5": "<scripting>",
-        "answer": 1
-    },
-    {
-        "question": "What is the correct syntax for referring to an external script called 'xxx.js'?",
-        "choice1": "<script href='xxx.js'>",
-        "choice2": "<script name='xxx.js'>",
-        "choice3": "<script src='xxx.js'>",
-        "choice4": "<script file='xxx.js'>",
-        "choice5": "<scripting>",
-        "answer": 3
-    },
-    {
-        "question": " How do you write 'Hello World' in an alert box?",
-        "choice1": "msgBox('Hello World');",
-        "choice2": "alertBox('Hello World');",
-        "choice3": "msg('Hello World');",
-        "choice4": "alert('Hello World');",
-        "choice5": "<scripting>",
-        "answer": 4
-    },
-    {
-        "question": "Inside which HTML element do we put the JavaScript??",
-        "choice1": "<script>",
-        "choice2": "<javascript>",
-        "choice3": "<js>",
-        "choice4": "<scripting>",
-        "choice5": "<scripting>",
-        "answer": 1
-    },
-    {
-        "question": "What is the correct syntax for referring to an external script called 'xxx.js'?",
-        "choice1": "<script href='xxx.js'>",
-        "choice2": "<script name='xxx.js'>",
-        "choice3": "<script src='xxx.js'>",
-        "choice4": "<script file='xxx.js'>",
-        "choice5": "<scripting>",
-        "answer": 3
-    },
-    {
-        "question": " How do you write 'Hello World' in an alert box?",
-        "choice1": "msgBox('Hello World');",
-        "choice2": "alertBox('Hello World');",
-        "choice3": "msg('Hello World');",
-        "choice4": "alert('Hello World');",
-        "choice5": "<scripting>",
-        "answer": 4
-    },
-    {
-        "question": " How do you write 'Hello World' in an alert box?",
-        "choice1": "msgBox('Hello World');",
-        "choice2": "alertBox('Hello World');",
-        "choice3": "msg('Hello World');",
-        "choice4": "alert('Hello World');",
-        "choice5": "<scripting>",
-        "answer": 4
-    }
+[
+  {
+    "topic": "redoks",
+    "question": "Menurut konsep pengikatan oksigen, reaksi 2Cu + O₂ → 2CuO termasuk reaksi …",
+    "choice1": "oksidasi",
+    "choice2": "reduksi",
+    "choice3": "autoredoks",
+    "choice4": "netralisasi",
+    "choice5": "bukan redoks",
+    "answer": 1,
+    "explanation": "Tembaga mengikat oksigen, jadi tembaga mengalami oksidasi.",
+    "reaksi": [
+      "2Cu + O₂ → 2CuO"
+    ]
+  },
+  {
+    "topic": "redoks",
+    "question": "Pada reaksi CuO + H₂ → Cu + H₂O, zat yang mengalami reduksi adalah …",
+    "choice1": "H₂",
+    "choice2": "CuO",
+    "choice3": "Cu",
+    "choice4": "H₂O",
+    "choice5": "tidak ada",
+    "answer": 2,
+    "explanation": "CuO melepas oksigen. Bilangan oksidasi Cu turun dari +2 ke 0.",
+    "reaksi": [
+      "CuO + H₂ → Cu + H₂O"
+    ],
+    "biloks": [
+      [
+        "CuO",
+        "Cu",
+        2
+      ],
+      [
+        "Cu",
+        "Cu",
+        0
+      ]
+    ]
+  },
+  {
+    "topic": "redoks",
+    "question": "Menurut konsep serah terima elektron, oksidasi adalah …",
+    "choice1": "penerimaan elektron",
+    "choice2": "pelepasan proton",
+    "choice3": "pelepasan elektron",
+    "choice4": "penurunan bilangan oksidasi",
+    "choice5": "pelepasan oksigen",
+    "answer": 3,
+    "explanation": "Oksidasi melepas elektron, reduksi menerima elektron."
+  },
+  {
+    "topic": "redoks",
+    "question": "Pada reaksi Mg + Cl₂ → MgCl₂, yang bertindak sebagai reduktor adalah …",
+    "choice1": "Cl₂",
+    "choice2": "MgCl₂",
+    "choice3": "Cl⁻",
+    "choice4": "Mg",
+    "choice5": "Mg²⁺",
+    "answer": 4,
+    "explanation": "Mg melepas 2 elektron (teroksidasi), sehingga Mg mereduksi Cl₂.",
+    "reaksi": [
+      "Mg + Cl₂ → MgCl₂"
+    ],
+    "biloks": [
+      [
+        "MgCl₂",
+        "Mg",
+        2
+      ],
+      [
+        "MgCl₂",
+        "Cl",
+        -1
+      ]
+    ]
+  },
+  {
+    "topic": "redoks",
+    "question": "Manakah reaksi yang BUKAN reaksi redoks?",
+    "choice1": "2Na + Cl₂ → 2NaCl",
+    "choice2": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "choice3": "Zn + CuSO₄ → ZnSO₄ + Cu",
+    "choice4": "2Mg + O₂ → 2MgO",
+    "choice5": "Fe₂O₃ + 3H₂SO₄ → Fe₂(SO₄)₃ + 3H₂O",
+    "answer": 5,
+    "explanation": "Fe tetap +3, S tetap +6, O tetap −2, dan H tetap +1.",
+    "reaksi": [
+      "2Na + Cl₂ → 2NaCl",
+      "CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "Zn + CuSO₄ → ZnSO₄ + Cu",
+      "2Mg + O₂ → 2MgO",
+      "Fe₂O₃ + 3H₂SO₄ → Fe₂(SO₄)₃ + 3H₂O"
+    ],
+    "biloks": [
+      [
+        "Fe₂O₃",
+        "Fe",
+        3
+      ],
+      [
+        "Fe₂(SO₄)₃",
+        "Fe",
+        3
+      ],
+      [
+        "H₂SO₄",
+        "S",
+        6
+      ]
+    ]
+  },
+  {
+    "topic": "redoks",
+    "question": "Manakah contoh reaksi autoredoks (disproporsionasi)?",
+    "choice1": "Cl₂ + 2NaOH → NaCl + NaClO + H₂O",
+    "choice2": "Zn + 2HCl → ZnCl₂ + H₂",
+    "choice3": "2H₂ + O₂ → 2H₂O",
+    "choice4": "NaOH + HCl → NaCl + H₂O",
+    "choice5": "Fe₂O₃ + 3CO → 2Fe + 3CO₂",
+    "answer": 1,
+    "explanation": "Cl₂ (0) sebagian tereduksi menjadi −1 (NaCl) dan sebagian teroksidasi menjadi +1 (NaClO).",
+    "reaksi": [
+      "Cl₂ + 2NaOH → NaCl + NaClO + H₂O",
+      "Zn + 2HCl → ZnCl₂ + H₂",
+      "2H₂ + O₂ → 2H₂O",
+      "NaOH + HCl → NaCl + H₂O",
+      "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+    ],
+    "biloks": [
+      [
+        "NaCl",
+        "Cl",
+        -1
+      ],
+      [
+        "NaClO",
+        "Cl",
+        1
+      ]
+    ]
+  },
+  {
+    "topic": "redoks",
+    "question": "Pada reaksi 2HI + H₂SO₄ → I₂ + SO₂ + 2H₂O, yang bertindak sebagai oksidator adalah …",
+    "choice1": "HI",
+    "choice2": "H₂SO₄",
+    "choice3": "I₂",
+    "choice4": "SO₂",
+    "choice5": "H₂O",
+    "answer": 2,
+    "explanation": "S dalam H₂SO₄ turun dari +6 ke +4 (tereduksi), jadi H₂SO₄ adalah oksidator.",
+    "reaksi": [
+      "2HI + H₂SO₄ → I₂ + SO₂ + 2H₂O"
+    ],
+    "biloks": [
+      [
+        "H₂SO₄",
+        "S",
+        6
+      ],
+      [
+        "SO₂",
+        "S",
+        4
+      ],
+      [
+        "HI",
+        "I",
+        -1
+      ]
+    ]
+  },
+  {
+    "topic": "biloks",
+    "question": "Pada reaksi Fe₂O₃ + 3CO → 2Fe + 3CO₂, bilangan oksidasi Fe berubah dari …",
+    "choice1": "0 menjadi +3",
+    "choice2": "+2 menjadi 0",
+    "choice3": "+3 menjadi 0",
+    "choice4": "+3 menjadi +2",
+    "choice5": "+6 menjadi 0",
+    "answer": 3,
+    "explanation": "Fe dalam Fe₂O₃ bernilai +3 dan menjadi unsur bebas (0).",
+    "reaksi": [
+      "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+    ],
+    "biloks": [
+      [
+        "Fe₂O₃",
+        "Fe",
+        3
+      ],
+      [
+        "Fe",
+        "Fe",
+        0
+      ]
+    ]
+  },
+  {
+    "topic": "redoks",
+    "question": "Setengah reaksi reduksi oksigen menjadi ion oksida yang setara adalah …",
+    "choice1": "O₂ + 2e⁻ → 2O²⁻",
+    "choice2": "3O₂ + 6e⁻ → 3O²⁻",
+    "choice3": "O₂ → 2O²⁻ + 4e⁻",
+    "choice4": "O₂ + 4e⁻ → 2O²⁻",
+    "choice5": "O₂ + 4e⁻ → O₂²⁻",
+    "answer": 4,
+    "explanation": "Dua atom O masing-masing menerima 2 elektron. Jumlah atom dan muatan sama di kedua ruas."
+  },
+  {
+    "topic": "biloks",
+    "question": "Bilangan oksidasi Mn dalam KMnO₄ adalah …",
+    "choice1": "+2",
+    "choice2": "+4",
+    "choice3": "+6",
+    "choice4": "−1",
+    "choice5": "+7",
+    "answer": 5,
+    "explanation": "K = +1 dan 4 × O = −8, sehingga Mn = +7.",
+    "biloks": [
+      [
+        "KMnO₄",
+        "Mn",
+        7
+      ]
+    ]
+  },
+  {
+    "topic": "biloks",
+    "question": "Bilangan oksidasi Cr dalam K₂Cr₂O₇ adalah …",
+    "choice1": "+6",
+    "choice2": "+3",
+    "choice3": "+5",
+    "choice4": "+7",
+    "choice5": "+12",
+    "answer": 1,
+    "explanation": "2(+1) + 2x + 7(−2) = 0, sehingga x = +6.",
+    "biloks": [
+      [
+        "K₂Cr₂O₇",
+        "Cr",
+        6
+      ]
+    ]
+  },
+  {
+    "topic": "biloks",
+    "question": "Bilangan oksidasi S dalam H₂SO₄ adalah …",
+    "choice1": "−2",
+    "choice2": "+6",
+    "choice3": "0",
+    "choice4": "+4",
+    "choice5": "+8",
+    "answer": 2,
+    "explanation": "2(+1) + x + 4(−2) = 0, sehingga x = +6.",
+    "biloks": [
+      [
+        "H₂SO₄",
+        "S",
+        6
+      ]
+    ]
+  },
+  {
+    "topic": "biloks",
+    "question": "Bilangan oksidasi O dalam H₂O₂ (hidrogen peroksida) adalah …",
+    "choice1": "−2",
+    "choice2": "0",
+    "choice3": "−1",
+    "choice4": "+1",
+    "choice5": "+2",
+    "answer": 3,
+    "explanation": "Pada peroksida, O bernilai −1: 2(+1) + 2(−1) = 0.",
+    "biloks": [
+      [
+        "H₂O₂",
+        "O",
+        -1
+      ]
+    ]
+  },
+  {
+    "topic": "biloks",
+    "question": "Bilangan oksidasi H dalam NaH adalah …",
+    "choice1": "+1",
+    "choice2": "0",
+    "choice3": "+2",
+    "choice4": "−1",
+    "choice5": "−2",
+    "answer": 4,
+    "explanation": "Pada hidrida logam, H bernilai −1 karena Na bernilai +1.",
+    "biloks": [
+      [
+        "NaH",
+        "H",
+        -1
+      ]
+    ]
+  },
+  {
+    "topic": "biloks",
+    "question": "Bilangan oksidasi N dalam ion NH₄⁺ adalah …",
+    "choice1": "+3",
+    "choice2": "−4",
+    "choice3": "+1",
+    "choice4": "+5",
+    "choice5": "−3",
+    "answer": 5,
+    "explanation": "x + 4(+1) = +1, sehingga x = −3.",
+    "biloks": [
+      [
+        "NH₄⁺",
+        "N",
+        -3
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama IUPAC senyawa Cu₂O adalah …",
+    "choice1": "tembaga(I) oksida",
+    "choice2": "tembaga(II) oksida",
+    "choice3": "tembaga(I) peroksida",
+    "choice4": "kupri oksida",
+    "choice5": "tembaga(III) oksida",
+    "answer": 1,
+    "explanation": "Cu bernilai +1, sehingga ditulis tembaga(I) oksida.",
+    "biloks": [
+      [
+        "Cu₂O",
+        "Cu",
+        1
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa FeCl₃ adalah …",
+    "choice1": "besi(II) klorida",
+    "choice2": "besi(III) klorida",
+    "choice3": "besi(III) klorit",
+    "choice4": "fero klorida",
+    "choice5": "besi(I) klorida",
+    "answer": 2,
+    "explanation": "Tiga Cl⁻ membuat Fe bernilai +3.",
+    "biloks": [
+      [
+        "FeCl₃",
+        "Fe",
+        3
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa MnO₂ adalah …",
+    "choice1": "mangan(II) oksida",
+    "choice2": "mangan(III) oksida",
+    "choice3": "mangan(IV) oksida",
+    "choice4": "mangan(VI) oksida",
+    "choice5": "mangan(VII) oksida",
+    "answer": 3,
+    "explanation": "2 × O = −4, sehingga Mn = +4.",
+    "biloks": [
+      [
+        "MnO₂",
+        "Mn",
+        4
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa N₂O₃ adalah …",
+    "choice1": "nitrogen trioksida",
+    "choice2": "trinitrogen dioksida",
+    "choice3": "dinitrogen pentaoksida",
+    "choice4": "dinitrogen trioksida",
+    "choice5": "nitrogen(II) oksida",
+    "answer": 4,
+    "explanation": "Senyawa dua nonlogam memakai awalan jumlah atom: di- dan tri-."
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa P₄O₁₀ adalah …",
+    "choice1": "fosfor oksida",
+    "choice2": "tetrafosfor oksida",
+    "choice3": "difosfor pentaoksida",
+    "choice4": "fosfor dekaoksida",
+    "choice5": "tetrafosfor dekaoksida",
+    "answer": 5,
+    "explanation": "Empat atom P (tetra) dan sepuluh atom O (deka)."
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Rumus kimia aluminium oksida adalah …",
+    "choice1": "Al₂O₃",
+    "choice2": "AlO",
+    "choice3": "Al₃O₂",
+    "choice4": "AlO₃",
+    "choice5": "Al₂O",
+    "answer": 1,
+    "explanation": "Dua Al³⁺ (+6) menetralkan tiga O²⁻ (−6).",
+    "biloks": [
+      [
+        "Al₂O₃",
+        "Al",
+        3
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Rumus kimia natrium sulfat adalah …",
+    "choice1": "NaSO₄",
+    "choice2": "Na₂SO₄",
+    "choice3": "Na₂SO₃",
+    "choice4": "Na₂S",
+    "choice5": "Na(SO₄)₂",
+    "answer": 2,
+    "explanation": "Ion sulfat SO₄²⁻ memerlukan dua ion Na⁺.",
+    "biloks": [
+      [
+        "Na₂SO₄",
+        "S",
+        6
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa NaClO₂ adalah …",
+    "choice1": "natrium hipoklorit",
+    "choice2": "natrium klorat",
+    "choice3": "natrium klorit",
+    "choice4": "natrium perklorat",
+    "choice5": "natrium klorida",
+    "answer": 3,
+    "explanation": "ClO₂⁻ adalah ion klorit.",
+    "biloks": [
+      [
+        "NaClO₂",
+        "Cl",
+        3
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Rumus kimia asam perklorat adalah …",
+    "choice1": "HClO",
+    "choice2": "HClO₂",
+    "choice3": "HClO₃",
+    "choice4": "HClO₄",
+    "choice5": "HCl",
+    "answer": 4,
+    "explanation": "HClO hipoklorit, HClO₂ klorit, HClO₃ klorat, HClO₄ perklorat.",
+    "biloks": [
+      [
+        "HClO₄",
+        "Cl",
+        7
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa Mg(OH)₂ adalah …",
+    "choice1": "magnesium oksida",
+    "choice2": "magnesium dioksida",
+    "choice3": "magnesium hidrida",
+    "choice4": "magnesium peroksida",
+    "choice5": "magnesium hidroksida",
+    "answer": 5,
+    "explanation": "Basa diberi nama logam diikuti kata hidroksida.",
+    "biloks": [
+      [
+        "Mg(OH)₂",
+        "Mg",
+        2
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa Fe(NO₃)₂ adalah …",
+    "choice1": "besi(II) nitrat",
+    "choice2": "besi(III) nitrat",
+    "choice3": "besi(II) nitrit",
+    "choice4": "besi(II) nitrida",
+    "choice5": "besi nitrat(II)",
+    "answer": 1,
+    "explanation": "Dua ion nitrat (NO₃⁻) membuat Fe bernilai +2.",
+    "biloks": [
+      [
+        "Fe(NO₃)₂",
+        "Fe",
+        2
+      ]
+    ]
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa NH₄Cl adalah …",
+    "choice1": "nitrogen klorida",
+    "choice2": "amonium klorida",
+    "choice3": "amonia klorida",
+    "choice4": "amonium klorat",
+    "choice5": "amonium klorit",
+    "answer": 2,
+    "explanation": "NH₄⁺ adalah ion amonium dan Cl⁻ ion klorida."
+  },
+  {
+    "topic": "tata-nama",
+    "question": "Nama senyawa C₃H₈ adalah …",
+    "choice1": "metana",
+    "choice2": "etana",
+    "choice3": "propana",
+    "choice4": "butana",
+    "choice5": "pentana",
+    "answer": 3,
+    "explanation": "Alkana dengan tiga atom C adalah propana."
+  }
 ]
